@@ -3,6 +3,7 @@
     <string name="app_description">Магия очистки ссылок для обмена.</string>
     <string name="tarnhelm_shortcuts">Обработка буфера обмена</string>
     <string name="copy_label">Копировать Tarnhelm</string>
+    <string name="process_copy_toast">Скопировано</string>
     <string name="read_only_toast">Текст только для чтения</string>
     <string name="rule_added_toast">«%s» добавлен</string>
     <string name="rule_added_failed_toast">Добавить не удалось. Неправильный формат?</string>

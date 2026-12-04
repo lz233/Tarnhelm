@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">Tarnhelm</string>
     <string name="copy_label">Tarnhelm 复制</string>
+    <string name="process_copy_toast">复制咗</string>
     <string name="read_only_toast">文本只读</string>
     <string name="rule_added_toast">已经添加咗「%s」</string>
     <string name="rule_added_failed_toast">添加失败。格式喺咪错咗？</string>
