@@ -125,4 +125,8 @@
     <string name="backupRestoreButton">Восстановление</string>
     <string name="backupRequestPermissionFailedToast">Вам следует предоставить это разрешение для продолжения</string>
     <string name="backupSaveViaSAFTitle">Сохранить в хранилище</string>
+    <string name="settingsBehaviorEnableDefaultUA">Использовать UA по умолчанию</string>
+    <string name="settingsBehaviorEnableDefaultUASummary">Использовать UA системного WebView в HTTP-запросах, если в правиле UA не указан</string>
+    <string name="settingsBehaviorOverrideUA">Переопределить UA</string>
+    <string name="settingsBehaviorOverrideUASummary">Укажите UA, который заменит любой существующий UA (оставьте пустым, чтобы отключить)</string>
 </resources>
